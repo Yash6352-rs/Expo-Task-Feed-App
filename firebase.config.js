@@ -8,7 +8,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBaQKuMlPXtXXZ__1YicYBJ_x9oUqtiSjw",
+  apiKey: "apiKey",
   authDomain: "expo-project-1-1420.firebaseapp.com",
   projectId: "expo-project-1-1420",
   storageBucket: "expo-project-1-1420.firebasestorage.app",
